@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>App Support — Pos</title>
+  <style>
+:root {
+  color-scheme: light dark;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+  --accent: #2563eb;
+  --accent-soft: #eff6ff;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0b1120;
+    --surface: #111827;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e293b;
+    --accent: #60a5fa;
+    --accent-soft: #172554;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 24px 16px 56px;
+}
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 500;
+}
+nav a:hover { text-decoration: underline; }
+.lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+.lang-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+.lang-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+  font-weight: 600;
+}
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 20px;
+}
+h1 { margin: 0 0 8px; font-size: 1.75rem; line-height: 1.25; }
+h2 { margin: 24px 0 10px; font-size: 1.2rem; }
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 16px;
+  font-size: 0.92rem;
+}
+th, td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: top;
+}
+th { color: var(--muted); font-weight: 600; }
+.locale-section + .locale-section {
+  margin-top: 24px;
+}
+.js-enabled .locale-section[hidden] {
+  display: none;
+}
+footer {
+  margin-top: 28px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+@media (max-width: 600px) {
+  .card { padding: 18px; }
+  th, td { padding: 8px 6px; }
+}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <strong>Pos</strong>
+      <nav aria-label="Legal navigation">
+      <a href="../">Privacy Policy</a>
+      <a href="../support/">Support</a>
+      </nav>
+    </header>
+    <div class="lang-bar" role="group" aria-label="Language">
+  <button type="button" class="lang-btn" data-lang-switch="en-US" aria-pressed="true">en-US</button>
+  <button type="button" class="lang-btn" data-lang-switch="cs-CZ" aria-pressed="false">cs-CZ</button>
+</div>
+    <main>
+<section class="card locale-section" data-locale="en-US" lang="en-US">
+  <h1>App Support — Pos</h1>
+  <div class="meta"><span><strong>Developer:</strong> Dung Pham</span> <span><strong>App Version:</strong> 0.8.0</span> <span><strong>Platforms:</strong> Android</span></div>
+  <p>Need help, want to report a bug, or have feedback? Reach our support team using the contact details below.</p>
+<h2>Contact Us</h2>
+<p>If you have questions about this policy or your privacy rights, please contact:</p>
+<ul>
+  <li><strong>Developer:</strong> Dung Pham</li>
+  <li><strong>Support Email:</strong> <a href="mailto:dungpasoftware@gmail.com">dungpasoftware@gmail.com</a></li>
+  <li><strong>Contact Phone:</strong> +84337672020</li>
+</ul>
+  <h2>Helpful Information to Include</h2>
+  <ul>
+    <li>Your device model and operating system version</li>
+    <li>The app version shown in settings or your store listing</li>
+    <li>Steps to reproduce the issue or screenshots if applicable</li>
+  </ul>
+</section>
+<section class="card locale-section" data-locale="cs-CZ" lang="cs-CZ">
+  <h1>App Support — Pos</h1>
+  <div class="meta"><span><strong>Developer:</strong> Dung Pham</span> <span><strong>App Version:</strong> 0.8.0</span> <span><strong>Platforms:</strong> Android</span></div>
+  <p>Need help, want to report a bug, or have feedback? Reach our support team using the contact details below.</p>
+<h2>Contact Us</h2>
+<p>If you have questions about this policy or your privacy rights, please contact:</p>
+<ul>
+  <li><strong>Developer:</strong> Dung Pham</li>
+  <li><strong>Support Email:</strong> <a href="mailto:dungpasoftware@gmail.com">dungpasoftware@gmail.com</a></li>
+  <li><strong>Contact Phone:</strong> +84337672020</li>
+</ul>
+  <h2>Helpful Information to Include</h2>
+  <ul>
+    <li>Your device model and operating system version</li>
+    <li>The app version shown in settings or your store listing</li>
+    <li>Steps to reproduce the issue or screenshots if applicable</li>
+  </ul>
+</section>
+    </main>
+    <footer>
+      <p>© Dung Pham — Pos</p>
+    </footer>
+  </div>
+  <script>
+(function () {
+  var sections = document.querySelectorAll("[data-locale]");
+  var buttons = document.querySelectorAll("[data-lang-switch]");
+  if (sections.length <= 1) return;
+  document.documentElement.classList.add("js-enabled");
+  function activate(locale) {
+    for (var i = 0; i < sections.length; i++) {
+      var s = sections[i];
+      s.hidden = s.getAttribute("data-locale") !== locale;
+    }
+    for (var j = 0; j < buttons.length; j++) {
+      var b = buttons[j];
+      b.setAttribute("aria-pressed", b.getAttribute("data-lang-switch") === locale ? "true" : "false");
+    }
+  }
+  for (var k = 0; k < buttons.length; k++) {
+    buttons[k].addEventListener("click", function () {
+      activate(this.getAttribute("data-lang-switch"));
+    });
+  }
+  var params = typeof URLSearchParams !== "undefined" ? new URLSearchParams(window.location.search) : null;
+  var requested = params ? params.get("lang") : null;
+  var browserLang = (navigator.language || "").toLowerCase();
+  var chosen = sections[0].getAttribute("data-locale");
+  for (var m = 0; m < sections.length; m++) {
+    var loc = sections[m].getAttribute("data-locale");
+    if (requested && loc.toLowerCase() === requested.toLowerCase()) { chosen = loc; break; }
+    if (!requested && browserLang && (loc.toLowerCase() === browserLang || loc.toLowerCase().split("-")[0] === browserLang.split("-")[0])) {
+      chosen = loc;
+      break;
+    }
+  }
+  activate(chosen);
+})();
+  </script>
+</body>
+</html>
